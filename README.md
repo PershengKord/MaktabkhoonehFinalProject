@@ -11,3 +11,6 @@ This project is used to practice Git and GitHub collaboration workflows.
 ## Feature add Description
 
 add new feature description in Readme.md file
+
+This project demonstrates
+basic GitHub collaboration workflows.
