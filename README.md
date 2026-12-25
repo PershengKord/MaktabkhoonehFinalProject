@@ -14,3 +14,5 @@ add new feature description in Readme.md file
 
 This project demonstrates
 basic GitHub collaboration workflows.
+
+Check CI
