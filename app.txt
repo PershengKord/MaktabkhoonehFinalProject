@@ -1,3 +1,6 @@
 
 Collaboration Demo Project
 Version 1.0
+
+changes for conflict in branch 2
+
